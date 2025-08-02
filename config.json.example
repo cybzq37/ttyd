@@ -1,0 +1,24 @@
+{
+    "servers": {
+        "local": {
+            "url": "ws://localhost:7681",
+            "username": "admin",
+            "password": "password",
+            "verify_ssl": true,
+            "timeout": 30
+        },
+        "remote": {
+            "url": "wss://example.com:8080",
+            "username": "user",
+            "password": "secret",
+            "verify_ssl": false,
+            "timeout": 60
+        }
+    },
+    "client_settings": {
+        "max_reconnect_attempts": 5,
+        "reconnect_delay": 2,
+        "terminal_encoding": "utf-8",
+        "enable_stats": true
+    }
+}
